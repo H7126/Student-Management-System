@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1779048039 source:e:\don't open this file\year 2\term 2\data structure\final-project\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+
